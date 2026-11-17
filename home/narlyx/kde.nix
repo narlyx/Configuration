@@ -1,4 +1,4 @@
 { homeModules, ... }: {
-  imports = [ homeModules.narlyx.desktop-apps ];
+  imports = [ homeModules.narlyx.apps ];
 }
 

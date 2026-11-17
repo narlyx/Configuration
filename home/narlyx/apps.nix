@@ -4,6 +4,7 @@
 
     homeModules.narlyx.ghostty
     homeModules.narlyx.librewolf
+    homeModules.narlyx.nextcloud_sync
 
   ];
 
@@ -16,7 +17,7 @@
     krita
     inkscape
     inkcut
-    davinci-resolve
+    # davinci-resolve
     obs-studio
     ardour
     handbrake

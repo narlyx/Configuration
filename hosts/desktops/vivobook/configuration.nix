@@ -10,6 +10,7 @@
   ];
 
   services.tailscale.enable = true;
+  programs.steam.enable = true;
 
   environment.sessionVariables = {
     QT_SCALE_FACTOR = "1";
