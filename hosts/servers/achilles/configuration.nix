@@ -5,7 +5,6 @@
     ./hardware-configuration.nix
     ./nextcloud.nix
     ./immich.nix
-    ./karakeep.nix
     ./paperless.nix
 
     # ./terraria.nix
