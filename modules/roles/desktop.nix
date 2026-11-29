@@ -7,4 +7,6 @@
     nixModules.features.flatpak
   ];
 
+  services.tailscale.enable = true;
+
 }

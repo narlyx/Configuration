@@ -7,8 +7,8 @@ let
 
 in {
 
-  "pocket-id-key.age".publicKeys = [ user-narlyx server-artemis ];
-  "pocket-id-api.age".publicKeys = [ user-narlyx server-artemis ];
+  "pocket_id_key.age".publicKeys = [ user-narlyx server-artemis ];
+  "pocket_id_api.age".publicKeys = [ user-narlyx server-artemis ];
   "karakeep-env.age".publicKeys = [ user-narlyx server-achilles ];
   "paperless_env.age".publicKeys = [ user-narlyx server-achilles ];
 

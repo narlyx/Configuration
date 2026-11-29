@@ -18,6 +18,16 @@
     ];
   };
 
+  services.jellyfin = {
+    enable = true;
+    openFirewall = true;
+  };
+
+  services.radarr = {
+    enable = true;
+    openFirewall = true;
+  };
+
   system.stateVersion = "25.11";
 
 }

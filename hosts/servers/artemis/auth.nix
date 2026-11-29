@@ -2,16 +2,15 @@
 
   imports = [ inputs.pocket-id-nixos.nixosModules.default ];
 
-  age.secrets.pocket-id-key.file = secretFiles.pocket-id-key;
-  age.secrets.pocket-id-api.file = secretFiles.pocket-id-api;
+  age.secrets.pocket_id_key.file = secretFiles.pocket_id_key;
+  age.secrets.pocket_id_api.file = secretFiles.pocket_id_api;
 
   services.pocket-id = {
     enable = true;
     settings.APP_URL = "https://keyring.${domain}";
-    dataDir = "/mnt/data/pocket-id";
     credentials = {
-      ENCRYPTION_KEY = config.age.secrets.pocket-id-key.path;
-      STATIC_API_KEY = config.age.secrets.pocket-id-key.path;
+      ENCRYPTION_KEY = config.age.secrets.pocket_id_key.path;
+      STATIC_API_KEY = config.age.secrets.pocket_id_key.path;
     };
   };
 

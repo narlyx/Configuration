@@ -9,7 +9,6 @@
     nixModules.features.virtualisation
   ];
 
-  services.tailscale.enable = true;
   programs.steam.enable = true;
 
   environment.sessionVariables = {
