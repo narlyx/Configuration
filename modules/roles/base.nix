@@ -26,6 +26,11 @@
     "flakes"
   ];
 
+  ### OVERLAYS ###
+  nixpkgs.overlays = [
+    inputs.nur.overlays.default
+  ];
+
   ### HOME ###
   home-manager = {
     useGlobalPkgs = true;
