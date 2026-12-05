@@ -1,10 +1,13 @@
-{ pkgs, servers, ... }: {
+{ pkgs, inputs, config, servers, secretFiles, domain, ... }: {
 
   imports = [
-
     ./hardware-configuration.nix
+    inputs.mydia.nixosModules.default
+  ];
 
- ];
+  age.secrets = {
+    mydia_secret.file = secretFiles.mydia_secret;
+  };
 
   fileSystems."/mnt/data" = {
     device = "192.168.0.159:/data";
@@ -18,14 +21,13 @@
     ];
   };
 
-  services.jellyfin = {
+  services.mydia = {
     enable = true;
-    openFirewall = true;
-  };
-
-  services.radarr = {
-    enable = true;
-    openFirewall = true;
+    package = inputs.mydia.packages.${pkgs.stdenv.hostPlatform.system}.default;
+    host = "0.0.0.0";
+    port = 4000;
+    secretKeyBaseFile = config.age.secrets.mydia_secret.path;
+    mediaLibraries = [ "/mnt/data/media/movies" "/mnt/media/tv" ];
   };
 
   system.stateVersion = "25.11";
