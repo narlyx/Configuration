@@ -27,7 +27,7 @@
       url = "github:nix-community/NUR";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    mydia.url = "github:getmydia/mydia";
+    nixarr.url = "github:nix-media-server/nixarr";
     # noctalia = {
     #   url = "github:noctalia-dev/noctalia-shell";
     #   inputs.nixpkgs.follows = "nixpkgs";

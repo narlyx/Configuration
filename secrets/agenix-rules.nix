@@ -11,6 +11,5 @@ in {
   "pocket_id_key.age".publicKeys = [ user-narlyx server-artemis ];
   "pocket_id_api.age".publicKeys = [ user-narlyx server-artemis ];
   "paperless_env.age".publicKeys = [ user-narlyx server-achilles ];
-  "mydia_secret.age".publicKeys = [ user-narlyx server-apollo ];
 
 }
