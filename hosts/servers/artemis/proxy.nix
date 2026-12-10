@@ -26,6 +26,10 @@
         extraConfig = "reverse_proxy * http://${servers.services.hostname}:2283";
       };
 
+      "https://theatre.${domain}" = {
+        extraConfig = "reverse_proxy * http://${servers.media.hostname}:8096";
+      };
+
       "https://records.${domain}" = {
         extraConfig = "reverse_proxy * http://${servers.services.hostname}:28981";
       };
